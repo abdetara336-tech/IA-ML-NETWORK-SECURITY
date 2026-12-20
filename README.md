@@ -205,7 +205,7 @@ Les performances obtenues sur le dataset doivent également être validées sur 
 
 ## 👨‍💻 12. Auteur
 
-**Nom :** [Ton nom]
+**Nom :** TARAK abdurrahmane
 
 **Formation :** Informatique décisionnelle et science des données
 
